@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "name": "CharGenUI Companion Sync",
+  "identifier": "chargenui_sync",
+  "author": "CharGenUI",
+  "github": "https://github.com/sca255/chargenui-lumiverse-sync",
+  "homepage": "https://github.com/sca255/chargenui",
+  "description": "Auto-sync and manage characters imported from CharGenUI (Character Card V3 / .charx) via live WebSocket IPC.",
+  "permissions": [
+    "characters",
+    "cors_proxy"
+  ],
+  "entry_backend": "dist/backend.js",
+  "entry_frontend": "dist/frontend.js",
+  "minimum_lumiverse_version": "0.1.0"
+}
